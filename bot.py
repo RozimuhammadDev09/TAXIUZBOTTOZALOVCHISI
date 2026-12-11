@@ -12,13 +12,6 @@ from keywords import KEYWORDS
 # ---------------- CONFIG ----------------
 TOKEN = "9130480974:AAHeNjbm84aDbIOmvnx3_dZpxAA9QZl6iNY"
 
-# ---- Admin ID'lar ----
-# Shu ID'dagi odamlar xabarida kalit so'z bo'lsa ham o'chirilmaydi.
-# Yangi admin qo'shish uchun shu ro'yxatga ID sonini qo'shib qo'ying (vergul bilan).
-ADMIN_IDS = {
-    6302873072,
-}
-
 # ---- Kalit so'zlar endi keywords.py faylidan olinadi ----
 
 # ---- REPLY QILINGAN XABARNI AVTO-O'CHIRISH ----
@@ -101,10 +94,7 @@ async def process_message(message: types.Message):
     if message.chat.type not in ("group", "supergroup"):
         return
 
-    # Adminlar yozgan xabarlarda kalit so'z bo'lsa ham o'chirilmasin
-    if message.from_user and message.from_user.id in ADMIN_IDS:
-        return
-
+    # Kalit so'zlar barcha yuboruvchilar, shu jumladan adminlar uchun tekshiriladi.
     # Oddiy matn yoki rasm/video ostidagi izoh (caption) - ikkalasi ham tekshiriladi
     text_to_check = message.text or message.caption or ""
 
