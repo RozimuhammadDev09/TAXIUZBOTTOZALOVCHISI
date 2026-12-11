@@ -54,7 +54,9 @@ KEYWORDS = [
     "Ketadiganlar", "Termiz Sariosiyo Uzun Taxi chati", "почта керак ", "+998905303368",
     "O'yinchoqlar dunyosi farzandlarimiz uchun", "@Sanoqchi_robot", "dastafka xizmati mavjud", "OVOZ BERISH", "OVOZ BERISH TUGASHIGA 1 KUN QOLD", "🔴BARCHA TO'LOVLAR KAFOLATLANGAN 00:00 GACHA BOSVOLILAR", "OVOZ BERISH UCHUN BOSING", "OVOZ",
     "+998905436868‌﻿‍", "КИЛИК БОР", "АФТО КОБЛТ", "КИЛЕНТ ВАКТИГА ЮРАМИЗ",
-    "Guruhlarga xabar yuborish endi avtomatik!", "@taksi_supF", "Botni olish uchun lichkaga yozing", "xabar yuborish", "Botni olish uchun", "🎁 15 kun bepu", "👩🏽‍🦱- Мангаям берчи линкини 🥹🙈", "@SuperDefenderBot", "👩🏽‍🦱- Яқинда нолиб юрудинку,эрим беъэтибор,гул тугул сўраган пулимниям бермиди деб 🙄", "👩🏽- 👇🏽👇🏽мана тезро уланвол лекин хич кимга айтма 🤫", ""
+    "Guruhlarga xabar yuborish endi avtomatik!", "@taksi_supF", "Botni olish uchun lichkaga yozing", "xabar yuborish", "Botni olish uchun", "🎁 15 kun bepu", "👩🏽‍🦱- Мангаям берчи линкини 🥹🙈", "@SuperDefenderBot", "👩🏽‍🦱- Яқинда нолиб юрудинку,эрим беъэтибор,гул тугул сўраган пулимниям бермиди деб 🙄", "👩🏽- 👇🏽👇🏽мана тезро уланвол лекин хич кимга айтма 🤫", "юрамиз", "оламиз",
+    "ПУСТОЙ МАШИНА БОР", "оламиз", "юрамиз", "🖥 БОР  🛜  БОР КЛИК БОР", "+998971136600", "+998971136600", "БИЗНЕС КЛАСС", "🚖  4 ОДАМ КАМ ПУСТОЙ", "+998901519061",
+    "(Имтхонга олиборибкеламз)"
 ]
 
 # Diqqat: aniq telefon raqamlar va bir martalik reklama ID'lari ro'yxatdan olib
