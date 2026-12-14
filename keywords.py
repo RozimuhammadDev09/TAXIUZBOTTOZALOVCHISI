@@ -56,7 +56,8 @@ KEYWORDS = [
     "+998905436868‌﻿‍", "КИЛИК БОР", "АФТО КОБЛТ", "КИЛЕНТ ВАКТИГА ЮРАМИЗ",
     "Guruhlarga xabar yuborish endi avtomatik!", "@taksi_supF", "Botni olish uchun lichkaga yozing", "xabar yuborish", "Botni olish uchun", "🎁 15 kun bepu", "👩🏽‍🦱- Мангаям берчи линкини 🥹🙈", "@SuperDefenderBot", "👩🏽‍🦱- Яқинда нолиб юрудинку,эрим беъэтибор,гул тугул сўраган пулимниям бермиди деб 🙄", "👩🏽- 👇🏽👇🏽мана тезро уланвол лекин хич кимга айтма 🤫", "юрамиз", "оламиз",
     "ПУСТОЙ МАШИНА БОР", "оламиз", "юрамиз", "🖥 БОР  🛜  БОР КЛИК БОР", "+998971136600", "+998971136600", "БИЗНЕС КЛАСС", "🚖  4 ОДАМ КАМ ПУСТОЙ", "+998901519061",
-    "(Имтхонга олиборибкеламз)"
+    "(Имтхонга олиборибкеламз)", "BENZIN. PROO", "✅  ORQADA 2. TA. KETADI", "✅ COBALT YANGI 2026", 
+    "+998902546446", "YURAMZ"
 ]
 
 # Diqqat: aniq telefon raqamlar va bir martalik reklama ID'lari ro'yxatdan olib
