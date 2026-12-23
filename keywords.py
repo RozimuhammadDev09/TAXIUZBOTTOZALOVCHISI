@@ -58,7 +58,9 @@ KEYWORDS = [
     "ПУСТОЙ МАШИНА БОР", "оламиз", "юрамиз", "🖥 БОР  🛜  БОР КЛИК БОР", "+998971136600", "+998971136600", "БИЗНЕС КЛАСС", "🚖  4 ОДАМ КАМ ПУСТОЙ", "+998901519061",
     "(Имтхонга олиборибкеламз)", "BENZIN. PROO", "✅  ORQADA 2. TA. KETADI", "✅ COBALT YANGI 2026", 
     "+998902546446", "YURAMZ", "+998952119944", "БУГУН 14:00 ГА ЙУРАМИЗ ЙАНГИ ПОКИЗА МАШИНА БОР",
-    "+998952119944", "ЙАНГИ ПОКИЗА МАШИНА БОР", "ТРЕКЕР 2  ❄️❄️❄️❄️", "+998979665285", "КЛЕНТ.      ВАҚТИГА.    ҚАРАБ"
+    "+998952119944", "ЙАНГИ ПОКИЗА МАШИНА БОР", "ТРЕКЕР 2  ❄️❄️❄️❄️", "+998979665285", "КЛЕНТ.      ВАҚТИГА.    ҚАРАБ", "👋 Hurmatli S!",
+    "👇 Pastdagi tugmani bosing", "🚖 Farg'ona ⇄ Qo'qon yo'nalishida taksi yoki pochta kerak bo'lsa, buyurtmani bot orqali bering. Haydovchi o'zi siz bilan tez bog'lanadi ✅", "https://100k.uz/oqim/805268", 
+    "HAMA MOSHINAGA BOR NARXI 139 MING", "DASTAFKASI BOR YETIB BORSA QOLIZGA OSANGIZ KEYIN TOLOV QILASIZ"
 ]
 
 # Diqqat: aniq telefon raqamlar va bir martalik reklama ID'lari ro'yxatdan olib
